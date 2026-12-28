@@ -13,3 +13,4 @@ __pycache__/
 # test / lint caches
 .pytest_cache/
 .ruff_cache/
+amibroker/
