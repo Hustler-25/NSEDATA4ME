@@ -18,3 +18,45 @@ DVL,2021-08-05,BONUS,1.5,ignore,Misfiled: this 1:2 bonus is Dhunseri Tea & Indus
 MELSTAR,2026-11-04,CONSOLIDATION,0.02,add,Capital reduction 1:50 (record 30-Aug-2024; company letter 20-Aug-2024); dated at first trade after suspension
 TANFACIND,2026-12-15,SPLIT,2.0,add,FV split Rs 10 -> Rs 5 (record 9-Mar-2026); dated at first NSE trade after long gap
 RELIANCE,2006-01-18,DEMERGER,1.2998,add,2006 demerger; previous close / NSE special session price 714.35
+BANKRAJAS,2007-08-16,BONUS,1.25,add,NSE: Agm/Div-20%/Bonus 1:4; missing locally; price move supports it
+BANKRAJAS,2008-09-18,BONUS,1.2,add,NSE: Bonus 1: 5; missing locally; price move supports it
+BIRLACOT,2009-10-23,SPLIT,10.0,add,NSE: Fv Split Rs.10/- To Re.1/; missing locally; price move supports it
+BIRLACOT,2010-09-29,BONUS,1.2,add,NSE: Bonus 1:5; missing locally; price move supports it
+BIRLAPOWER,2009-04-24,SPLIT,10.0,add,NSE: Fv Split Rs.10/- To Rs.1/; missing locally; price move supports it
+COX&KINGS,2011-06-21,SPLIT,2.0,add,NSE: Face Value Split From Rs.10/- To Rs.5/-; missing locally; price move supports it
+DOLPHINOFF,2007-01-11,BONUS,1.6,add,NSE: Bonus 3:5; missing locally; price move supports it
+DOLPHINOFF,2009-06-29,BONUS,1.4,add,NSE: Agm/ Div-Rs.3 / Bonus 2:5; missing locally; price move supports it
+GDL,2007-08-02,BONUS,1.25,add,NSE: Bonus 1:4; missing locally; price move supports it
+GLODYNE,2011-02-10,SPLIT,1.66667,add,NSE: Face Value Split From Rs.10/- To Rs.6/-; missing locally; price move supports it
+GUJNRECOKE,2008-10-17,BONUS,1.4,add,NSE: Bonus 2:5; missing locally; price move supports it
+HINDDORROL,2006-11-23,BONUS,1.2,add,NSE: Bonus 1:5; missing locally; price move supports it
+IVRCLAH,2010-05-20,BONUS,1.5,add,NSE: Bonus 1:2; missing locally; price move supports it
+MOSERBAER,2007-07-17,BONUS,1.5,add,NSE: Bonus 1:2; missing locally; price move supports it
+OPTOCIRCUI,2007-10-25,BONUS,1.5,add,NSE: Bonus 1:2; missing locally; price move supports it
+OPTOCIRCUI,2008-11-03,BONUS,1.7,add,NSE: Bonus 7:10; missing locally; price move supports it
+PDPL,2010-09-13,BONUS,1.33333,add,NSE: Annual General Meeting/Dividend Rs.2/- Per Share/Bonus 1:3; missing locally; price move supports it
+SHREEASHTA,2010-02-01,BONUS,5.0,add,NSE: Bonus 4:1; missing locally; price move supports it
+SREINFRA,2011-02-10,BONUS,1.8,add,NSE: Bonus 4:5 (Pursuant To Scheme Of Amalgamation); missing locally; price move supports it
+VALECHAENG,2007-10-04,BONUS,1.5,add,NSE: Bonus 1:2; missing locally; price move supports it
+VALECHAENG,2008-10-01,BONUS,1.5,add,NSE: Bonus 1:2; missing locally; price move supports it
+GEMINI,2007-07-17,SPLIT,1.898,ignore,"price estimate 1.898, replaced by NSE ratio"
+GEMINI,2007-07-17,BONUS,2.0,add,NSE: Bonus 1:1; replaces price estimate
+GUJRATGAS,2009-09-17,SPLIT,1.9184,ignore,"price estimate 1.9184, replaced by NSE ratio"
+GUJRATGAS,2009-09-17,BONUS,2.0,add,NSE: Bonus 1:1; replaces price estimate
+HINDDORROL,2010-03-15,SPLIT,2.1157,ignore,"price estimate 2.1157, replaced by NSE ratio"
+HINDDORROL,2010-03-15,BONUS,2.0,add,NSE: Bonus 1:1; replaces price estimate
+NANDAN,2007-01-18,SPLIT,1.9059,ignore,"price estimate 1.9059, replaced by NSE ratio"
+NANDAN,2007-01-18,BONUS,2.0,add,NSE: Bonus 1:1; replaces price estimate
+STER,2010-06-21,BONUS,2.0,add,NSE: Bonus 1:1 And Face Value Split From Rs.2/- To Re.1/-; replaces price estimate
+STER,2010-06-21,SPLIT,2.0,add,NSE: Bonus 1:1 And Face Value Split From Rs.2/- To Re.1/-; replaces price estimate
+RESURGERE,2010-09-15,BONUS,3.0,add,NSE: Annual General Meeting/Bonus 2:1/Face Value Split From Rs.10/- To Re.1/-; replaces price estimate
+RESURGERE,2010-09-15,SPLIT,10.0,add,NSE: Annual General Meeting/Bonus 2:1/Face Value Split From Rs.10/- To Re.1/-; replaces price estimate
+HEXAWARE,2011-02-24,BONUS,2.0,add,NSE: Dividend Rs 1.40 Per Share / Bonus 1:1; replaces price estimate
+ALCHEMIST,2007-03-08,BONUS,2.0,add,NSE: Bonus 1:1; replaces price estimate
+BATLIBOI,2007-09-26,SPLIT,2.0,add,NSE: Fv Split Rs.10/- To Rs.5/; replaces price estimate
+GUJNRECOKE,2006-09-28,BONUS,2.0,add,NSE: Bonus 1:1; replaces price estimate
+KSOILS,2007-07-18,SPLIT,10.0,add,NSE: Fv Split Rs.10/- To Re.1/; replaces price estimate
+NITINFIRE,2010-11-04,SPLIT,5.0,add,NSE: Face Value Split From Rs.10/- To Rs.2/-; replaces price estimate
+REIAGROLTD,2009-02-05,SPLIT,10.0,add,NSE: Fv Split Rs.10/- To Re.1/; replaces price estimate
+SHREEASHTA,2009-08-20,SPLIT,10.0,add,NSE: Fv Split Rs.10/- To Rs.1/; replaces price estimate
+WINSOMYARN,2010-01-21,SPLIT,10.0,add,NSE: Fv Split Rs.10 To Re.1; replaces price estimate
