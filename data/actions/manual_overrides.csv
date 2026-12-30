@@ -17,3 +17,4 @@ TPHQ,2020-05-21,SPLIT,0.8,ignore,eod2 reference only: NSE has no corporate actio
 DVL,2021-08-05,BONUS,1.5,ignore,Misfiled: this 1:2 bonus is Dhunseri Tea & Industries (DTIL) not DVL. NSE's PR zip files it under DTIL (applied there: 521.15 -> 330.00 open / 346.65 close = 0.665x on 2021-08-05) while the seed DB and NSE's action feed (NSE MCP 2026-10-27) list it under DVL and nothing under DTIL; DVL opened 303.30 on a 300.75 prior close and has no -33% step anywhere in its history
 MELSTAR,2026-11-04,CONSOLIDATION,0.02,add,Capital reduction 1:50 (record 30-Aug-2024; company letter 20-Aug-2024); dated at first trade after suspension
 TANFACIND,2026-12-15,SPLIT,2.0,add,FV split Rs 10 -> Rs 5 (record 9-Mar-2026); dated at first NSE trade after long gap
+RELIANCE,2006-01-18,DEMERGER,1.2998,add,2006 demerger; previous close / NSE special session price 714.35
