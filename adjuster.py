@@ -471,7 +471,7 @@ def reconcile_ex_dates(actions: pd.DataFrame, store: Store, window: int = 25, to
     if "orig_ex_date" not in actions:
         actions["orig_ex_date"] = actions["ex_date"]
     # a demerger factor is measured from the ex-date prices themselves: nothing to reconcile
-    adj = actions[actions["type"].isin(ADJUSTING_TYPES) & (actions["type"] != "DEMERGER")
+    adj = actions[actions["type"].isin(ADJUSTING_TYPES) & (actions["type"] != "DEMERGER") & (actions["source"] != "manual")
                   & actions["factor"].notna() & actions["key"].notna()]
     shifted = 0
     unconfirmed: List[int] = []

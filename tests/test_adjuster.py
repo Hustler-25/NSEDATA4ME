@@ -241,6 +241,14 @@ def test_reconcile_moves_ex_date_to_price_drop(data_dir):
     assert "by price check" in out["purpose"].iloc[0]
 
 
+def test_reconcile_keeps_manual_ex_date(data_dir):
+    dates = pd.bdate_range("2024-01-01", periods=10)
+    s = _store_with(data_dir, "AAA", dates, [100, 101, 102, 103, 51.5, 52, 52.5, 53, 53.5, 54])
+    acts = pd.DataFrame({"key": ["AAA"], "symbol": ["AAA"], "ex_date": [pd.Timestamp("2024-01-09")], "type": ["SPLIT"],
+                         "factor": [2.0], "purpose": ["MANUAL: x"], "source": ["manual"]})
+    assert adjuster.reconcile_ex_dates(acts, s)["ex_date"].iloc[0] == pd.Timestamp("2024-01-09")
+
+
 def test_fill_unparsed_from_prices(data_dir):
     dates = pd.bdate_range("2024-01-01", periods=6)
     s = _store_with(data_dir, "AAA", dates, [100, 100, 100, 20.2, 20.1, 20.3])  # 10 -> 2 split = x5
