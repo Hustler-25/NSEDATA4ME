@@ -471,7 +471,7 @@ def reconcile_ex_dates(actions: pd.DataFrame, store: Store, window: int = 25, to
     if "orig_ex_date" not in actions:
         actions["orig_ex_date"] = actions["ex_date"]
     # a demerger factor is measured from the ex-date prices themselves: nothing to reconcile
-    adj = actions[actions["type"].isin(ADJUSTING_TYPES) & (actions["type"] != "DEMERGER") & (actions["source"] != "manual")
+    adj = actions[actions["type"].isin(ADJUSTING_TYPES) & (actions["type"] != "DEMERGER")
                   & actions["factor"].notna() & actions["key"].notna()]
     shifted = 0
     unconfirmed: List[int] = []
@@ -487,6 +487,8 @@ def reconcile_ex_dates(actions: pd.DataFrame, store: Store, window: int = 25, to
         with np.errstate(divide="ignore", invalid="ignore"):
             logr = np.log(close[1:] / close[:-1])  # logr[i] = move into row i+1
         for idx, r in grp.iterrows():
+            if r.source == "manual":
+                continue  # never moved or changed, but still counts in same_day below
             ex = np.datetime64(r.ex_date, "ns")
             if ex <= dates[0] or ex > dates[-1]:
                 continue

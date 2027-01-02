@@ -249,6 +249,14 @@ def test_reconcile_keeps_manual_ex_date(data_dir):
     assert adjuster.reconcile_ex_dates(acts, s)["ex_date"].iloc[0] == pd.Timestamp("2024-01-09")
 
 
+def test_reconcile_counts_manual_row_on_same_day(data_dir):
+    dates = pd.bdate_range("2024-01-01", periods=10)
+    s = _store_with(data_dir, "AAA", dates, [400, 401, 402, 403, 101, 102, 103, 104, 105, 106])
+    acts = pd.DataFrame({"key": ["AAA"] * 2, "symbol": ["AAA"] * 2, "ex_date": [dates[4]] * 2, "type": ["BONUS", "SPLIT"],
+                         "factor": [2.0, 2.0], "purpose": ["Bon 1:1", "MANUAL: x"], "source": ["seed", "manual"]})
+    assert list(adjuster.reconcile_ex_dates(acts, s)["factor"]) == [2.0, 2.0]
+
+
 def test_fill_unparsed_from_prices(data_dir):
     dates = pd.bdate_range("2024-01-01", periods=6)
     s = _store_with(data_dir, "AAA", dates, [100, 100, 100, 20.2, 20.1, 20.3])  # 10 -> 2 split = x5
